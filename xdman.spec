@@ -1,6 +1,6 @@
 Name: xdman
 Version: 5.0.74
-Release: 1
+Release: 2
 Summary: Xtreme Download Manager
 License: GPLv2
 Group:	Networking/File transfer
